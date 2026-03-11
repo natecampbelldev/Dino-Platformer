@@ -1,0 +1,29 @@
+/* reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* variables */
+:root {
+
+}
+
+body {
+  background: #1c1c1c;
+  color: white;
+  font-family: sans-serif;
+  text-align: center;
+}
+
+#hud {
+  background: #333;
+  padding: 10px;
+}
+
+canvas {
+  display: block;
+  margin: 0 auto;
+  background: skyblue;
+}
